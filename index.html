@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sports Squad Constraint Checker</title>
+  <meta name="description" content="Validate a seven-player futsal squad against squad composition rules for the inter-hostel match." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Sports Squad Constraint Checker</h1>
+    <p class="subtitle">Inter-Hostel Futsal &mdash; Squad Validation Tool</p>
+  </header>
+
+  <main>
+
+    <!-- Left column: roster with checkboxes (built by script.js) -->
+    <section id="roster-section" aria-label="Player roster">
+      <h2>Player Roster</h2>
+      <div id="roster"></div>
+    </section>
+
+    <!-- Right column: counts + live rule summary -->
+    <div id="panel">
+
+      <section id="summary-section" aria-label="Squad summary">
+        <h2>Squad Summary</h2>
+        <table id="summary">
+          <tbody>
+            <tr>
+              <td>Selected</td>
+              <td id="cnt-total">0</td>
+            </tr>
+            <tr>
+              <td>Goalkeepers</td>
+              <td id="cnt-gk">0</td>
+            </tr>
+            <tr>
+              <td>Defenders</td>
+              <td id="cnt-def">0</td>
+            </tr>
+            <tr>
+              <td>Forwards</td>
+              <td id="cnt-fwd">0</td>
+            </tr>
+            <tr>
+              <td>Utility</td>
+              <td id="cnt-utl">0</td>
+            </tr>
+            <tr class="cohort-row">
+              <td>YEAR_2</td>
+              <td id="cnt-y2">0</td>
+            </tr>
+            <tr class="cohort-row">
+              <td>YEAR_3</td>
+              <td id="cnt-y3">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="rules-section" aria-label="Rule summary">
+        <h2>Rule Summary</h2>
+        <ul id="rules" aria-live="polite">
+          <li id="rule-size">
+            <span class="rule-icon" aria-hidden="true"></span>
+            Squad size = 7
+          </li>
+          <li id="rule-gk">
+            <span class="rule-icon" aria-hidden="true"></span>
+            Goalkeepers = 1
+          </li>
+          <li id="rule-def">
+            <span class="rule-icon" aria-hidden="true"></span>
+            Defenders &ge; 2
+          </li>
+          <li id="rule-fwd">
+            <span class="rule-icon" aria-hidden="true"></span>
+            Forwards &ge; 2
+          </li>
+          <li id="rule-avail">
+            <span class="rule-icon" aria-hidden="true"></span>
+            No unavailable players
+          </li>
+          <li id="rule-y2">
+            <span class="rule-icon" aria-hidden="true"></span>
+            YEAR_2 &le; 4
+          </li>
+          <li id="rule-y3">
+            <span class="rule-icon" aria-hidden="true"></span>
+            YEAR_3 &le; 4
+          </li>
+        </ul>
+      </section>
+
+    </div><!-- /#panel -->
+
+  </main>
+
+  <!-- Action buttons -->
+  <div id="actions">
+    <button id="btn-validate">Validate Squad</button>
+    <button id="btn-sample">Load Sample</button>
+    <button id="btn-reset">Reset</button>
+  </div>
+
+  <!-- Validation result (filled by script.js) -->
+  <section id="result" aria-live="polite" aria-label="Validation result"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
