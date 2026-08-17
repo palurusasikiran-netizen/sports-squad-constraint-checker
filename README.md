@@ -3,6 +3,10 @@
 A browser-based validation tool for checking whether a manually selected
 inter-hostel futsal squad satisfies all the required squad constraints.
 
+## Live Demo
+
+[Open Sports Squad Constraint Checker](https://palurusasikiran-netizen.github.io/sports-squad-constraint-checker/)
+
 ## Problem Overview
 
 The application is designed to validate a selected futsal squad from a
